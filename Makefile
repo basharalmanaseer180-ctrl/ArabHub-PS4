@@ -2,16 +2,16 @@ TARGET = ArabHub
 OBJS = main.o
 
 CC = clang
-CFLAGS = -target x86_64-pc-freebsd-elf -fPIC -funwind-tables -I$(OO_PS4_TOOLCHAIN)/include
-LDFLAGS = -target x86_64-pc-freebsd-elf -fuse-ld=lld -L$(OO_PS4_TOOLCHAIN)/lib -lSceLibcInternal -lkernel -lSceVideoOut -lSceUserService
+CFLAGS = -c
+LDFLAGS =
 
 all: $(TARGET).elf
 
 $(TARGET).elf: $(OBJS)
-	$(CC) $(OBJS) -o $@ $(LDFLAGS)
+	$(CC) $(OBJS) -o $@
 
 %.o: %.c
-	$(CC) $(CFLAGS) -c $< -o $@
+	$(CC) $(CFLAGS) $< -o $@
 
 clean:
 	rm -f $(OBJS) $(TARGET).elf
