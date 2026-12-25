@@ -1,0 +1,53 @@
+{
+  "app_name": "ArabHub PS4",
+  "version": "2.0",
+  "language": "Arabic",
+  "games": [
+    {
+      "id": 1,
+      "name": "GTA V",
+      "size": "60GB",
+      "version": "1.33"
+    },
+    {
+      "id": 2,
+      "name": "FIFA 25",
+      "size": "55GB",
+      "version": "1.0"
+    },
+    {
+      "id": 3,
+      "name": "God of War",
+      "size": "45GB",
+      "version": "1.0"
+    },
+    {
+      "id": 4,
+      "name": "Spider-Man 2",
+      "size": "70GB",
+      "version": "1.0"
+    }
+  ],
+  "tools": [
+    {
+      "id": 1,
+      "name": "GoldHEN",
+      "desc": "تفعيل الذهب للالعاب"
+    },
+    {
+      "id": 2,
+      "name": "HEN",
+      "desc": "تفعيل الهين"
+    },
+    {
+      "id": 3,
+      "name": "Cheats",
+      "desc": "غش للالعاب"
+    }
+  ],
+  "settings": {
+    "theme": "dark",
+    "language": "ar",
+    "auto_update": true
+  }
+}
